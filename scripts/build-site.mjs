@@ -76,10 +76,6 @@ const home = document('Home', '/', `
       <div class="home-layout">
         <aside class="profile-margin">
           <img class="portrait" src="${escape(profile.photo)}" alt="${escape(profile.name)}" width="4200" height="2801" fetchpriority="high">
-          <div class="affiliation">
-            <p>${escape(profile.title)}</p>
-            <p class="institution">${escape(profile.institution)}</p>
-          </div>
           <div class="profile-links"><a href="${escape(profile.cv)}">CV</a><a href="${escape(profile.scholar)}">Google Scholar</a></div>
         </aside>
         <div class="introduction">

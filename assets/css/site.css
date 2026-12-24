@@ -35,9 +35,6 @@ p { margin: 0 0 24px; }
 .home-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 66px; }
 .profile-margin { padding-top: 7px; }
 .portrait { display: block; width: 100%; height: auto; align-self: start; }
-.affiliation { color: var(--muted); font-size: 18px; line-height: 1.35; }
-.affiliation p { margin: 20px 0 0; }
-.affiliation .institution { margin-top: 13px; color: var(--ink); }
 .profile-links { display: flex; flex-wrap: wrap; gap: 12px 25px; font-family: var(--sans); font-size: 14px; line-height: 1.5; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .profile-links a { padding: 4px 0; }
 .introduction { border-left: 1px solid var(--rule); padding-left: 30px; margin-left: -30px; }
@@ -77,10 +74,7 @@ p { margin: 0 0 24px; }
   h2 { font-size: 28px; }
   .home-layout { display: flex; flex-direction: column; gap: 32px; }
   .profile-margin { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 18px; padding-top: 0; }
-  .affiliation { font-size: 16px; line-height: 1.4; }
-  .affiliation p { margin-top: 0; }
-  .affiliation .institution { margin-top: 9px; }
-  .profile-links { grid-column: 1 / -1; margin-top: 0; padding-top: 14px; }
+  .profile-links { flex-direction: column; align-items: flex-start; align-self: center; gap: 0; margin: 0; padding: 0; border: 0; }
   .introduction { border-left: none; padding: 0; margin: 0; }
   .introduction h1 { font-size: 39px; margin-bottom: 25px; }
   .research-description { font-size: 22px; }
