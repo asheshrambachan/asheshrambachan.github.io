@@ -38,9 +38,8 @@ p { margin: 0 0 24px; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 12px 25px; font-family: var(--sans); font-size: 14px; line-height: 1.5; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .profile-links a { padding: 4px 0; }
 .introduction { border-left: 1px solid var(--rule); padding-left: 30px; margin-left: -30px; }
-.introduction h1 { margin-bottom: 31px; font-size: clamp(36px, 5vw, 53px); }
+.introduction h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
 .research-description { font-size: 22px; line-height: 1.5; }
-.research-description p:first-child { font-size: 28px; line-height: 1.26; letter-spacing: -.015em; margin-bottom: 28px; }
 .research-description p:last-child { margin-bottom: 0; }
 .paper-list { list-style: none; padding: 0; margin: 0; }
 .paper { margin: 0 0 35px; break-inside: avoid; }
@@ -62,7 +61,6 @@ p { margin: 0 0 24px; }
   .home-layout { grid-template-columns: 170px minmax(0, 1fr); gap: 39px; }
   .introduction { padding-left: 20px; margin-left: -20px; }
   .research-description { font-size: 21px; }
-  .research-description p:first-child { font-size: 25px; }
 }
 @media (max-width: 600px) {
   .site-shell { margin: 25px auto 52px; padding: 0 23px; }
@@ -76,9 +74,7 @@ p { margin: 0 0 24px; }
   .profile-margin { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 18px; padding-top: 0; }
   .profile-links { flex-direction: column; align-items: flex-start; align-self: center; gap: 0; margin: 0; padding: 0; border: 0; }
   .introduction { border-left: none; padding: 0; margin: 0; }
-  .introduction h1 { font-size: 39px; margin-bottom: 25px; }
   .research-description { font-size: 22px; }
-  .research-description p:first-child { font-size: 27px; }
   .paper h3, .paper h2 { font-size: 23px; }
   .paper { margin-bottom: 32px; }
   .paper-links a, .profile-links a { min-height: 44px; display: inline-flex; align-items: center; }
