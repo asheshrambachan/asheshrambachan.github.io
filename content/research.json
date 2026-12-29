@@ -80,6 +80,10 @@
         {
           "label": "Draft",
           "url": "https://arxiv.org/abs/2608.23524"
+        },
+        {
+          "label": "NBER Methods Lecture videos",
+          "url": "https://www.nber.org/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data"
         }
       ]
     },
